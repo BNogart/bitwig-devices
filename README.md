@@ -1,17 +1,17 @@
-# Bitwig SubGrid — `Voice`
+﻿# Bitwig SubGrid â€” `Voice`
 
 A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 `Swarm + Sine + Multiply + Chebyshev` of the Poly Grid preset *Amber*.
 
 > **Status: test build.** The module container, jacks, panel sizing and DSP
 > embedding are validated, but the DSP inside is a deliberate **pass-through**
-> scaffold (`Out 1 = In + mods × 0.0001`, `Out 2 = In`). It does not yet
+> scaffold (`Out 1 = In + mods Ã— 0.0001`, `Out 2 = In`). It does not yet
 > reproduce the Amber voice. It exists to validate the SubGrid module format
 > end to end.
 
 | Device | Type | What it does |
 | --- | --- | --- |
-| [Voice](Bitwig-6.1.7/Voice.bwmodule) | Grid module | SubGrid of Swarm / Sine / Multiply / Chebyshev — test build with pass-through DSP |
+| [Voice](Bitwig-6.1.7/Voice.bwmodule) | Grid module | SubGrid of Swarm / Sine / Multiply / Chebyshev â€” test build with pass-through DSP |
 
 ## What it looks like
 
@@ -19,7 +19,7 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
   `Sine Wrap`, `Swarm Skirt`, `Swarm Spread`, `Chebyshev Order`
 - **Right jacks (2):** `Out 1`, `Out 2`
 - **No knobs.** Parameters are internal; the jacks are the interface.
-- Body 35 × 76 grid units, sized to the number of jacks.
+- Body 35 Ã— 76 grid units, sized to the number of jacks.
 
 ## Compatibility
 
@@ -28,7 +28,7 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 | Bitwig | 6.1.7 (Windows x64) |
 | Document version | 202 |
 | Module UUID | `89a676ac-e03b-4aa2-aea3-46d7938ec707` |
-| Revision | 3 |
+| Revision | 4 |
 | Author | BNogart |
 | Category | Mix |
 | Type | `application/bitwig-module` |
@@ -41,7 +41,7 @@ Requires Patchbay (BML) with **Framework: Nitro Devices** enabled.
 1. Unpack this package anywhere, e.g. `C:\BitwigModules\subgrid`.
 2. Close Bitwig and open Patchbay (BML).
 3. Tick **Framework: Nitro Devices**.
-4. **Tools → Device Folders →** add the unpacked folder, then **Load**.
+4. **Tools â†’ Device Folders â†’** add the unpacked folder, then **Load**.
 5. In Bitwig, open a Grid and look under **Mix** for **Voice**.
 
 ## Install, route B: as a Patchbay source
@@ -55,10 +55,10 @@ Bitwig-6.1.7/Voice.bwmodule
 
 1. In Patchbay, add `BNogart/bitwig-devices` as a **device** source.
 2. It fetches into `devices\BNogart_bitwig-devices\Bitwig-6.1.7\`.
-3. **Tools → Device Folders →** add that folder once it exists, then **Load**.
+3. **Tools â†’ Device Folders â†’** add that folder once it exists, then **Load**.
 
 Keep device files out of Patchbay's managed `mods\` folder and out of the
-`devices\<owner>_<repo>\` trees of sources you do not own — those are synced and
+`devices\<owner>_<repo>\` trees of sources you do not own â€” those are synced and
 unknown files are removed.
 
 ### Updating
@@ -78,4 +78,4 @@ incremented on every build.
 
 ## Licence
 
-MIT — see `LICENSE`.
+MIT â€” see `LICENSE`.
