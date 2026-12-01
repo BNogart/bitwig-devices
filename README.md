@@ -28,7 +28,7 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 | Bitwig | 6.1.7 (Windows x64) |
 | Document version | 202 |
 | Module UUID | `89a676ac-e03b-4aa2-aea3-46d7938ec707` |
-| Revision | 6 |
+| Revision | 7 |
 | Author | BNogart |
 | Category | Mix |
 | Type | `application/bitwig-module` |
