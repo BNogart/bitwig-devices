@@ -1,4 +1,4 @@
-﻿# Bitwig SubGrid â€” `Voice`
+﻿# Bitwig SubGrid â€” `SubGrid`
 
 A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 `Swarm + Sine + Multiply + Chebyshev` of the Poly Grid preset *Amber*.
@@ -11,7 +11,7 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 
 | Device | Type | What it does |
 | --- | --- | --- |
-| [Voice](Bitwig-6.1.7/Voice.bwmodule) | Grid module | SubGrid of Swarm / Sine / Multiply / Chebyshev â€” test build with pass-through DSP |
+| [SubGrid](Bitwig-6.1.7/SubGrid.bwmodule) | Grid module | SubGrid of Swarm / Sine / Multiply / Chebyshev â€” test build with pass-through DSP |
 
 ## What it looks like
 
@@ -28,11 +28,11 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 | Bitwig | 6.1.7 (Windows x64) |
 | Document version | 202 |
 | Module UUID | `89a676ac-e03b-4aa2-aea3-46d7938ec707` |
-| Revision | 5 |
+| Revision | 6 |
 | Author | BNogart |
 | Category | Mix |
 | Type | `application/bitwig-module` |
-| File | `Bitwig-6.1.7/Voice.bwmodule` |
+| File | `Bitwig-6.1.7/SubGrid.bwmodule` |
 
 Requires Patchbay (BML) with **Framework: Nitro Devices** enabled.
 
@@ -42,7 +42,7 @@ Requires Patchbay (BML) with **Framework: Nitro Devices** enabled.
 2. Close Bitwig and open Patchbay (BML).
 3. Tick **Framework: Nitro Devices**.
 4. **Tools â†’ Device Folders â†’** add the unpacked folder, then **Load**.
-5. In Bitwig, open a Grid and look under **Mix** for **Voice**.
+5. In Bitwig, open a Grid and look under **Mix** for **SubGrid**.
 
 ## Install, route B: as a Patchbay source
 
@@ -50,7 +50,7 @@ This repository is `BNogart/bitwig-devices`. Patchbay device sources are plain
 repositories with per-version folders:
 
 ```
-Bitwig-6.1.7/Voice.bwmodule
+Bitwig-6.1.7/SubGrid.bwmodule
 ```
 
 1. In Patchbay, add `BNogart/bitwig-devices` as a **device** source.
