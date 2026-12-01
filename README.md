@@ -9,6 +9,10 @@ A custom **Grid module** for Bitwig Studio 6.1.7, generated from the cluster
 > reproduce the Amber voice. It exists to validate the SubGrid module format
 > end to end.
 
+| Device | Type | What it does |
+| --- | --- | --- |
+| [Voice](Bitwig-6.1.7/Voice.bwmodule) | Grid module | SubGrid of Swarm / Sine / Multiply / Chebyshev — test build with pass-through DSP |
+
 ## What it looks like
 
 - **Left jacks (8):** `In`, `Sine Detune`, `Sine Phase Mod`, `Sine Pitch`,
